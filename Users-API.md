@@ -20,6 +20,8 @@
     <b>201 - Created</b>
     <pre>{ "id": "5a9b89f3-b5de-4df1-922d-53f7fdac1e42",
   "email": "example@kyokan.io",
+  "first_name": "John",
+  "last_name": "Doe",
   "wallet_address": null,
   "jwt": "TOKEN" }</pre>
   </td>
@@ -65,7 +67,9 @@
   <td>
     <b>200 - OK</b>
     <pre>{ "id": "5a9b89f3-b5de-4df1-922d-53f7fdac1e42",
-  "email": "example@kyokan.io"
+  "email": "example@kyokan.io",
+  "first_name": "John",
+  "last_name": "Doe",
   "wallet_address": null,
   "jwt": "TOKEN" }</pre>
   </td>
