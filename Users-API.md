@@ -11,7 +11,10 @@
     <b>Required:</b><br>
     <code>user[email]</code> - The user's email <br>
     <code>user[password]</code> - The user's password <br>
-    <code>user[password_confirmation]</code> - Confirmation of the password
+    <code>user[password_confirmation]</code> - Confirmation of the password<br>
+    <b>Optional:</b><br>
+    <code>user[first_name]</code><br>
+    <code>user[last_name]</code>
   </td>
 </tr>
 <tr>
